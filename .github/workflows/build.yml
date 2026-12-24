@@ -138,4 +138,4 @@ jobs:
           path: coverage.out
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
